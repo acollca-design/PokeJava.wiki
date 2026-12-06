@@ -6,11 +6,11 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
 
 | # | Nombre | Vida | Energía | Ataque | Defensa | Velocidad | Ataques comunes | Especial |
 |---|---|---|---|---|---|---|---|---|
-| 1 | La Roca | 130 | 50 | 80 | 95 | 25 | Punch, Kick | Slam Sísmico (45) |
-| 2 | Gatoso | 90 | 120 | 85 | 35 | 100 | Dash, Kick | Zarpazo Relámpago (38) |
-| 3 | Turbo | 105 | 150 | 70 | 60 | 75 | Dash, Kick | Turbo Overdrive (42) |
-| 4 | Mago | 85 | 180 | 90 | 40 | 65 | Bola de Fuego, Golpe Relámpago | Meteoro Arcano (50) |
-| 5 | Barquito de papel | 70 | 140 | 75 | 25 | 90 | Tajo de Papel, Kick | Tsunami de Folio (48) |
+| 1 | La Roca | 190 | 100 | 60 | 70 | 20 | Puñetazo, Cabezazo | Slam Sísmico (52) |
+| 2 | Gatoso | 160 | 120 | 75 | 45 | 100 | Arañazo, Mordisco | Zarpazo Relámpago (58) |
+| 3 | Turbo | 180 | 140 | 70 | 55 | 80 | Derrape, Atropello | Turbo Overdrive (52) |
+| 4 | Mago | 150 | 150 | 95 | 35 | 55 | Chispa, Bola de Fuego | Meteoro Arcano (68) |
+| 5 | Barquito de papel | 150 | 130 | 85 | 35 | 70 | Tajo de Papel, Avión Kamikaze | Tsunami de Folio (65) |
 
 ---
 
@@ -23,20 +23,20 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
    '-------'     
 ```
 
-**Perfil:** Tanque puro. Aguanta muchísimo y pega fuerte, pero es lento y su especial no es muy potente en comparación con otros.
+**Perfil:** Tanque puro. Aguanta muchísimo y pega decente, pero es lento. Su energía es la más baja del juego, así que debe administrar bien el especial.
 
 | Estadística | Valor |
 |---|---|
-| Vida | 130 |
-| Energía | 50 |
-| Ataque | 80 |
-| Defensa | 95 |
-| Velocidad | 25 |
+| Vida | 190 |
+| Energía | 100 |
+| Ataque | 60 |
+| Defensa | 70 |
+| Velocidad | 20 |
 
-- **Ataques comunes:** Punch, Kick
-- **Especial:** *Slam Sísmico* — 45 de daño
+- **Ataques comunes:** Puñetazo, Cabezazo
+- **Especial:** *Slam Sísmico* — 52 de daño
 
-**Curiosidad:** Es el personaje con mayor defensa y vida del juego, pero su baja energía lo hace vulnerable a quedarse sin recursos si abusa de los ataques.
+**Curiosidad:** Es el personaje con mayor defensa (70) y vida (190), pero también el más lento (20) y el que tiene menos energía (100).
 
 ---
 
@@ -49,18 +49,18 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
   (           )   
 ```
 
-**Perfil:** Velocista frágil. Muy rápido y con mucha energía, pero cualquier golpe le duele.
+**Perfil:** Velocista resistente. Es el más rápido y tiene buena vida, aunque su defensa no es alta.
 
 | Estadística | Valor |
 |---|---|
-| Vida | 90 |
+| Vida | 160 |
 | Energía | 120 |
-| Ataque | 85 |
-| Defensa | 35 |
+| Ataque | 75 |
+| Defensa | 45 |
 | Velocidad | 100 |
 
-- **Ataques comunes:** Dash, Kick
-- **Especial:** *Zarpazo Relámpago* — 38 de daño
+- **Ataques comunes:** Arañazo, Mordisco
+- **Especial:** *Zarpazo Relámpago* — 58 de daño
 
 **Curiosidad:** Es el personaje más rápido del juego (100 de velocidad), lo que lo convierte en un rival muy peligroso si no lo eliminás rápido.
 
@@ -79,16 +79,16 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
 
 | Estadística | Valor |
 |---|---|
-| Vida | 105 |
-| Energía | 150 |
+| Vida | 180 |
+| Energía | 140 |
 | Ataque | 70 |
-| Defensa | 60 |
-| Velocidad | 75 |
+| Defensa | 55 |
+| Velocidad | 80 |
 
-- **Ataques comunes:** Dash, Kick
-- **Especial:** *Turbo Overdrive* — 42 de daño
+- **Ataques comunes:** Derrape, Atropello
+- **Especial:** *Turbo Overdrive* — 52 de daño
 
-**Curiosidad:** Es el personaje con más energía del juego (150), lo que le permite usar el especial muchas veces.
+**Curiosidad:** Tiene la segunda vida más alta (180) y la segunda energía más alta (140), aunque no destaca especialmente en ninguna estadística.
 
 ---
 
@@ -105,16 +105,16 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
 
 | Estadística | Valor |
 |---|---|
-| Vida | 85 |
-| Energía | 180 |
-| Ataque | 90 |
-| Defensa | 40 |
-| Velocidad | 65 |
+| Vida | 150 |
+| Energía | 150 |
+| Ataque | 95 |
+| Defensa | 35 |
+| Velocidad | 55 |
 
-- **Ataques comunes:** Bola de Fuego, Golpe Relámpago
-- **Especial:** *Meteoro Arcano* — 50 de daño (el especial más potente)
+- **Ataques comunes:** Chispa, Bola de Fuego
+- **Especial:** *Meteoro Arcano* — 68 de daño (el especial más potente)
 
-**Curiosidad:** Su especial es el ataque más fuerte de todo el juego (50 de daño base).
+**Curiosidad:** Su especial es el ataque más fuerte de todo el juego (68 de daño base). También tiene el ataque más alto (95) y la energía más alta (150).
 
 ---
 
@@ -127,17 +127,17 @@ Actualmente el juego cuenta con **5 personajes jugables**. Todos comparten el mi
     \___^____/    
 ```
 
-**Perfil:** Frágil y veloz. Mucha energía y ataques baratos, pero cualquier ataque lo deja temblando.
+**Perfil:** Frágil y con ataques potentes. Comparte las estadísticas defensivas más bajas, pero su especial es el segundo más fuerte.
 
 | Estadística | Valor |
 |---|---|
-| Vida | 70 |
-| Energía | 140 |
-| Ataque | 75 |
-| Defensa | 25 |
-| Velocidad | 90 |
+| Vida | 150 |
+| Energía | 130 |
+| Ataque | 85 |
+| Defensa | 35 |
+| Velocidad | 70 |
 
-- **Ataques comunes:** Tajo de Papel, Kick
-- **Especial:** *Tsunami de Folio* — 48 de daño
+- **Ataques comunes:** Tajo de Papel, Avión Kamikaze
+- **Especial:** *Tsunami de Folio* — 65 de daño
 
-**Curiosidad:** Es el personaje más débil en defensa (25) y vida (70) del juego. Todo o nada.
+**Curiosidad:** Empata con Mago como el personaje con menos vida (150) y menos defensa (35). Su especial hace 65 de daño, siendo el segundo más potente del juego.
